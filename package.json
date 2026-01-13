@@ -1,0 +1,47 @@
+{
+  "name": "request-core-adapter",
+  "version": "1.0.0",
+  "description": "基于适配器模式的统一请求工具库",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "request",
+    "http",
+    "adapter",
+    "axios",
+    "umi-request"
+  ],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.19.0",
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "axios": ">=0.21.0",
+    "umi-request": ">=1.0.0"
+  },
+  "devDependencies": {
+    "axios": ">=0.21.0",
+    "umi-request": ">=1.0.0",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
+  }
+}
